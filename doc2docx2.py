@@ -161,9 +161,9 @@ class SimpleDialogForm(Ui_MainWindow, QMainWindow):
                         self.textEdit.append(str)
                         self.successList.append(name)
                     except Exception as e:
-                        str = name + "转换失败"
+                        str = name + "转换失败: " + str(e)
                         self.textEdit.append(str)
-                        self.errorList.append(name)
+                        self.errorList.append(name + " - " + str(e))
                         continue
 
         self.writeMsg()
